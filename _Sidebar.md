@@ -5,8 +5,6 @@
 * Build Targets
 * Command Line Tool Usage
 
-***
-
 ## Documentation
 
 * Grammar
